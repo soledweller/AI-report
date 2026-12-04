@@ -1,17 +1,17 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T07:29:18.262400+08:00",
-  "raw_count": 976,
+  "generated_at": "2026-12-04T20:44:28.384163+08:00",
+  "raw_count": 700,
   "selected_count": 50,
   "repos": [
     {
       "full_name": "rasbt/LLMs-from-scratch",
       "html_url": "https://github.com/rasbt/LLMs-from-scratch",
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
-      "stargazers_count": 109511,
-      "forks_count": 16922,
-      "watchers_count": 109511,
-      "open_issues_count": 15,
+      "stargazers_count": 109539,
+      "forks_count": 16926,
+      "watchers_count": 109539,
+      "open_issues_count": 16,
       "language": "Jupyter Notebook",
       "license_name": "NOASSERTION",
       "topics": [
@@ -37,7 +37,7 @@
       ],
       "pushed_at": "2026-12-02T23:34:38Z",
       "created_at": "2023-07-23T18:15:57Z",
-      "updated_at": "2026-12-03T22:51:25Z",
+      "updated_at": "2026-12-04T12:34:21Z",
       "matched_keywords": [
         "llm"
       ],
@@ -45,17 +45,17 @@
         "Fine-tuning",
         "LLM"
       ],
-      "trend_score": 92.95,
+      "trend_score": 91.48,
       "reason": "已有较高社区关注度；命中 ai, artificial-intelligence, deep-learning, generative-ai 等 AI 相关 topic；关键词覆盖 llm；可归入 Fine-tuning, LLM 方向。"
     },
     {
       "full_name": "vllm-project/vllm",
       "html_url": "https://github.com/vllm-project/vllm",
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "stargazers_count": 98140,
-      "forks_count": 25692,
-      "watchers_count": 98140,
-      "open_issues_count": 11789,
+      "stargazers_count": 98191,
+      "forks_count": 25712,
+      "watchers_count": 98191,
+      "open_issues_count": 11787,
       "language": "Python",
       "license_name": "Apache-2.0",
       "topics": [
@@ -80,9 +80,9 @@
         "tpu",
         "transformer"
       ],
-      "pushed_at": "2026-12-03T22:57:37Z",
+      "pushed_at": "2026-12-04T12:35:04Z",
       "created_at": "2023-02-09T11:23:20Z",
-      "updated_at": "2026-12-03T23:20:44Z",
+      "updated_at": "2026-12-04T12:23:06Z",
       "matched_keywords": [
         "llm"
       ],
@@ -96,56 +96,13 @@
       "reason": "已有较高社区关注度；命中 inference, llm 等 AI 相关 topic；关键词覆盖 llm；可归入 Inference, LLM, Memory, Serving 方向。"
     },
     {
-      "full_name": "BerriAI/litellm",
-      "html_url": "https://github.com/BerriAI/litellm",
-      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "stargazers_count": 64438,
-      "forks_count": 13797,
-      "watchers_count": 64438,
-      "open_issues_count": 5837,
-      "language": "Python",
-      "license_name": "NOASSERTION",
-      "topics": [
-        "ai-gateway",
-        "anthropic",
-        "azure-openai",
-        "bedrock",
-        "gateway",
-        "langchain",
-        "litellm",
-        "llm",
-        "llm-gateway",
-        "llmops",
-        "mcp-gateway",
-        "openai",
-        "openai-proxy",
-        "rust",
-        "rust-ai",
-        "vertex-ai"
-      ],
-      "pushed_at": "2026-12-03T23:27:43Z",
-      "created_at": "2023-07-27T00:09:52Z",
-      "updated_at": "2026-12-03T23:20:14Z",
-      "matched_keywords": [
-        "llm"
-      ],
-      "categories": [
-        "AI Security",
-        "Inference",
-        "LLM",
-        "MLOps"
-      ],
-      "trend_score": 85.6,
-      "reason": "已有较高社区关注度；命中 llm 等 AI 相关 topic；关键词覆盖 llm；可归入 AI Security, Inference, LLM, MLOps 方向。"
-    },
-    {
       "full_name": "Shubhamsaboo/awesome-llm-apps",
       "html_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "stargazers_count": 146772,
-      "forks_count": 21656,
-      "watchers_count": 146772,
-      "open_issues_count": 56,
+      "stargazers_count": 146846,
+      "forks_count": 21666,
+      "watchers_count": 146846,
+      "open_issues_count": 58,
       "language": "Python",
       "license_name": "Apache-2.0",
       "topics": [
@@ -154,9 +111,9 @@
         "python",
         "rag"
       ],
-      "pushed_at": "2026-12-02T06:49:22Z",
+      "pushed_at": "2026-12-04T07:23:31Z",
       "created_at": "2024-04-29T05:30:25Z",
-      "updated_at": "2026-12-03T23:01:47Z",
+      "updated_at": "2026-12-04T12:42:39Z",
       "matched_keywords": [
         "llm"
       ],
@@ -165,17 +122,17 @@
         "LLM",
         "RAG"
       ],
-      "trend_score": 84.65,
+      "trend_score": 86.5,
       "reason": "已有较高社区关注度；命中 agents, rag 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, LLM, RAG 方向。"
     },
     {
       "full_name": "langchain-ai/langchain",
       "html_url": "https://github.com/langchain-ai/langchain",
       "description": "The agent engineering platform.",
-      "stargazers_count": 150359,
-      "forks_count": 25229,
-      "watchers_count": 150359,
-      "open_issues_count": 812,
+      "stargazers_count": 150383,
+      "forks_count": 25231,
+      "watchers_count": 150383,
+      "open_issues_count": 814,
       "language": "Python",
       "license_name": "MIT",
       "topics": [
@@ -200,9 +157,9 @@
         "rag",
         "typescript"
       ],
-      "pushed_at": "2026-12-03T22:58:02Z",
+      "pushed_at": "2026-12-04T08:32:53Z",
       "created_at": "2022-10-17T02:58:36Z",
-      "updated_at": "2026-12-03T23:27:06Z",
+      "updated_at": "2026-12-04T12:39:03Z",
       "matched_keywords": [
         "llm"
       ],
@@ -218,10 +175,10 @@
       "full_name": "Significant-Gravitas/AutoGPT",
       "html_url": "https://github.com/Significant-Gravitas/AutoGPT",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "stargazers_count": 188272,
-      "forks_count": 45807,
-      "watchers_count": 188272,
-      "open_issues_count": 854,
+      "stargazers_count": 188273,
+      "forks_count": 45810,
+      "watchers_count": 188273,
+      "open_issues_count": 846,
       "language": "Python",
       "license_name": "NOASSERTION",
       "topics": [
@@ -243,9 +200,9 @@
         "self-hosted",
         "workflow-automation"
       ],
-      "pushed_at": "2026-12-03T23:25:49Z",
+      "pushed_at": "2026-12-04T12:42:53Z",
       "created_at": "2023-03-16T09:21:07Z",
-      "updated_at": "2026-12-03T23:26:38Z",
+      "updated_at": "2026-12-04T12:30:40Z",
       "matched_keywords": [
         "llm"
       ],
@@ -262,10 +219,10 @@
       "full_name": "f/prompts.chat",
       "html_url": "https://github.com/f/prompts.chat",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "stargazers_count": 179204,
-      "forks_count": 22798,
-      "watchers_count": 179204,
-      "open_issues_count": 104,
+      "stargazers_count": 179245,
+      "forks_count": 22797,
+      "watchers_count": 179245,
+      "open_issues_count": 103,
       "language": "MDX",
       "license_name": "NOASSERTION",
       "topics": [
@@ -288,9 +245,9 @@
         "prompts-chat",
         "typescript"
       ],
-      "pushed_at": "2026-12-03T12:23:04Z",
+      "pushed_at": "2026-12-04T09:49:48Z",
       "created_at": "2022-12-05T13:54:13Z",
-      "updated_at": "2026-12-03T23:26:51Z",
+      "updated_at": "2026-12-04T12:24:10Z",
       "matched_keywords": [
         "llm"
       ],
@@ -305,10 +262,10 @@
       "full_name": "huggingface/transformers",
       "html_url": "https://github.com/huggingface/transformers",
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-      "stargazers_count": 169588,
-      "forks_count": 35381,
-      "watchers_count": 169588,
-      "open_issues_count": 1236,
+      "stargazers_count": 169622,
+      "forks_count": 35391,
+      "watchers_count": 169622,
+      "open_issues_count": 1254,
       "language": "Python",
       "license_name": "Apache-2.0",
       "topics": [
@@ -332,9 +289,9 @@
         "transformer",
         "vlm"
       ],
-      "pushed_at": "2026-12-03T23:24:38Z",
+      "pushed_at": "2026-12-04T12:26:28Z",
       "created_at": "2018-10-29T13:56:00Z",
-      "updated_at": "2026-12-03T23:24:01Z",
+      "updated_at": "2026-12-04T12:40:07Z",
       "matched_keywords": [
         "llm"
       ],
@@ -353,10 +310,10 @@
       "full_name": "open-webui/open-webui",
       "html_url": "https://github.com/open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stargazers_count": 160165,
-      "forks_count": 23237,
-      "watchers_count": 160165,
-      "open_issues_count": 244,
+      "stargazers_count": 160208,
+      "forks_count": 23241,
+      "watchers_count": 160208,
+      "open_issues_count": 254,
       "language": "Svelte",
       "license_name": "NOASSERTION",
       "topics": [
@@ -376,9 +333,9 @@
         "ui",
         "webui"
       ],
-      "pushed_at": "2026-12-03T21:44:41Z",
+      "pushed_at": "2026-12-04T04:26:54Z",
       "created_at": "2023-10-06T22:08:27Z",
-      "updated_at": "2026-12-03T22:51:32Z",
+      "updated_at": "2026-12-04T12:32:05Z",
       "matched_keywords": [
         "llm"
       ],
@@ -393,11 +350,11 @@
     {
       "full_name": "unslothai/unsloth",
       "html_url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "stargazers_count": 80707,
-      "forks_count": 7559,
-      "watchers_count": 80707,
-      "open_issues_count": 704,
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "stargazers_count": 80789,
+      "forks_count": 7569,
+      "watchers_count": 80789,
+      "open_issues_count": 710,
       "language": "Python",
       "license_name": "Apache-2.0",
       "topics": [
@@ -422,9 +379,9 @@
         "ui",
         "unsloth"
       ],
-      "pushed_at": "2026-12-03T23:25:22Z",
+      "pushed_at": "2026-12-04T12:38:51Z",
       "created_at": "2023-11-29T16:50:09Z",
-      "updated_at": "2026-12-03T23:14:09Z",
+      "updated_at": "2026-12-04T12:41:17Z",
       "matched_keywords": [
         "llm"
       ],
@@ -435,64 +392,17 @@
         "Quantization",
         "Speech"
       ],
-      "trend_score": 81.17,
+      "trend_score": 81.18,
       "reason": "已有较高社区关注度；命中 ai, llm 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, Diffusion, LLM, Quantization 方向。"
-    },
-    {
-      "full_name": "mudler/LocalAI",
-      "html_url": "https://github.com/mudler/LocalAI",
-      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
-      "stargazers_count": 50679,
-      "forks_count": 4671,
-      "watchers_count": 50679,
-      "open_issues_count": 119,
-      "language": "Go",
-      "license_name": "MIT",
-      "topics": [
-        "agents",
-        "ai",
-        "api",
-        "audio-generation",
-        "decentralized",
-        "distributed",
-        "image-generation",
-        "libp2p",
-        "llama",
-        "llm",
-        "mcp",
-        "musicgen",
-        "object-detection",
-        "rerank",
-        "stable-diffusion",
-        "text-generation",
-        "tts"
-      ],
-      "pushed_at": "2026-12-03T23:23:21Z",
-      "created_at": "2023-03-18T22:58:02Z",
-      "updated_at": "2026-12-03T23:24:14Z",
-      "matched_keywords": [
-        "llm"
-      ],
-      "categories": [
-        "Agent",
-        "Audio",
-        "Diffusion",
-        "LLM",
-        "Speech",
-        "Video",
-        "Vision"
-      ],
-      "trend_score": 80.83,
-      "reason": "已有较高社区关注度；命中 agents, ai, llm 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, Audio, Diffusion, LLM 方向。"
     },
     {
       "full_name": "NousResearch/hermes-agent",
       "html_url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stargazers_count": 268083,
-      "forks_count": 61067,
-      "watchers_count": 268083,
-      "open_issues_count": 54301,
+      "stargazers_count": 268229,
+      "forks_count": 61118,
+      "watchers_count": 268229,
+      "open_issues_count": 54413,
       "language": "Python",
       "license_name": "MIT",
       "topics": [
@@ -510,9 +420,9 @@
         "nous-research",
         "openai"
       ],
-      "pushed_at": "2026-12-03T23:27:48Z",
+      "pushed_at": "2026-12-04T12:41:29Z",
       "created_at": "2025-07-22T22:22:28Z",
-      "updated_at": "2026-12-03T23:26:42Z",
+      "updated_at": "2026-12-04T12:42:37Z",
       "matched_keywords": [
         "llm"
       ],
@@ -527,10 +437,10 @@
       "full_name": "langgenius/dify",
       "html_url": "https://github.com/langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stargazers_count": 162379,
-      "forks_count": 25650,
-      "watchers_count": 162379,
-      "open_issues_count": 1360,
+      "stargazers_count": 162410,
+      "forks_count": 25651,
+      "watchers_count": 162410,
+      "open_issues_count": 1365,
       "language": "Python",
       "license_name": "NOASSERTION",
       "topics": [
@@ -554,9 +464,9 @@
         "skills",
         "workflow"
       ],
-      "pushed_at": "2026-12-03T17:41:56Z",
+      "pushed_at": "2026-12-04T11:44:05Z",
       "created_at": "2023-04-12T07:40:24Z",
-      "updated_at": "2026-12-03T23:26:11Z",
+      "updated_at": "2026-12-04T12:21:51Z",
       "matched_keywords": [
         "llm"
       ],
@@ -571,62 +481,13 @@
       "reason": "已有较高社区关注度；命中 ai, llm 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, Automation, LLM, RAG 方向。"
     },
     {
-      "full_name": "Zackriya-Solutions/meetily",
-      "html_url": "https://github.com/Zackriya-Solutions/meetily",
-      "description": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai",
-      "stargazers_count": 33259,
-      "forks_count": 3713,
-      "watchers_count": 33259,
-      "open_issues_count": 435,
-      "language": "Rust",
-      "license_name": "MIT",
-      "topics": [
-        "ai",
-        "ai-meeting-assistant",
-        "llm",
-        "local-ai",
-        "mac",
-        "meeting-minutes",
-        "meeting-notes",
-        "offline-first",
-        "ollama",
-        "parakeet",
-        "privacy-focused",
-        "privacy-tools",
-        "rust",
-        "self-hosted",
-        "sortformer",
-        "speech-to-text",
-        "transcription",
-        "whisper",
-        "whisper-cpp",
-        "windows"
-      ],
-      "pushed_at": "2026-12-03T16:16:47Z",
-      "created_at": "2024-12-26T12:52:14Z",
-      "updated_at": "2026-12-03T22:46:01Z",
-      "matched_keywords": [
-        "speaker diarization",
-        "whisper"
-      ],
-      "categories": [
-        "AI Security",
-        "Audio",
-        "Inference",
-        "LLM",
-        "Speech"
-      ],
-      "trend_score": 80.2,
-      "reason": "已有较高社区关注度；命中 ai, llm 等 AI 相关 topic；关键词覆盖 speaker diarization, whisper；可归入 AI Security, Audio, Inference, LLM 方向。"
-    },
-    {
       "full_name": "Graphify-Labs/graphify",
       "html_url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "stargazers_count": 156690,
-      "forks_count": 15070,
-      "watchers_count": 156690,
-      "open_issues_count": 1763,
+      "stargazers_count": 156905,
+      "forks_count": 15088,
+      "watchers_count": 156905,
+      "open_issues_count": 1789,
       "language": "Python",
       "license_name": "Apache-2.0",
       "topics": [
@@ -653,7 +514,7 @@
       ],
       "pushed_at": "2026-12-03T21:34:32Z",
       "created_at": "2026-04-03T15:49:07Z",
-      "updated_at": "2026-12-03T23:27:47Z",
+      "updated_at": "2026-12-04T12:42:06Z",
       "matched_keywords": [
         "llm"
       ],
@@ -670,10 +531,10 @@
       "full_name": "sgl-project/sglang",
       "html_url": "https://github.com/sgl-project/sglang",
       "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
-      "stargazers_count": 39360,
-      "forks_count": 11109,
-      "watchers_count": 39360,
-      "open_issues_count": 7847,
+      "stargazers_count": 39385,
+      "forks_count": 11133,
+      "watchers_count": 39385,
+      "open_issues_count": 7890,
       "language": "Python",
       "license_name": "Apache-2.0",
       "topics": [
@@ -696,9 +557,9 @@
         "vlm",
         "wan"
       ],
-      "pushed_at": "2026-12-03T23:27:46Z",
+      "pushed_at": "2026-12-04T12:37:02Z",
       "created_at": "2024-01-08T04:15:52Z",
-      "updated_at": "2026-12-03T22:14:00Z",
+      "updated_at": "2026-12-04T12:27:57Z",
       "matched_keywords": [
         "language model",
         "large language model"
@@ -710,17 +571,17 @@
         "Multimodal",
         "Serving"
       ],
-      "trend_score": 79.77,
+      "trend_score": 79.78,
       "reason": "已有较高社区关注度；命中 diffusion, inference, llm 等 AI 相关 topic；关键词覆盖 language model, large language model；可归入 Diffusion, Inference, LLM, Multimodal 方向。"
     },
     {
       "full_name": "firecrawl/firecrawl",
       "html_url": "https://github.com/firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "stargazers_count": 216218,
-      "forks_count": 11535,
-      "watchers_count": 216218,
-      "open_issues_count": 879,
+      "stargazers_count": 216665,
+      "forks_count": 11607,
+      "watchers_count": 216665,
+      "open_issues_count": 876,
       "language": "TypeScript",
       "license_name": "AGPL-3.0",
       "topics": [
@@ -744,9 +605,9 @@
         "web-search",
         "webscraping"
       ],
-      "pushed_at": "2026-12-03T22:36:09Z",
+      "pushed_at": "2026-12-04T11:28:07Z",
       "created_at": "2024-04-15T21:02:29Z",
-      "updated_at": "2026-12-03T23:26:44Z",
+      "updated_at": "2026-12-04T12:42:52Z",
       "matched_keywords": [
         "llm"
       ],
@@ -754,17 +615,17 @@
         "Agent",
         "LLM"
       ],
-      "trend_score": 79.67,
+      "trend_score": 79.68,
       "reason": "已有较高社区关注度；命中 ai, llm 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, LLM 方向。"
     },
     {
       "full_name": "OpenHands/OpenHands",
       "html_url": "https://github.com/OpenHands/OpenHands",
       "description": "🙌 OpenHands: AI-Driven Development",
-      "stargazers_count": 94831,
-      "forks_count": 12727,
-      "watchers_count": 94831,
-      "open_issues_count": 1284,
+      "stargazers_count": 94871,
+      "forks_count": 12732,
+      "watchers_count": 94871,
+      "open_issues_count": 1295,
       "language": "TypeScript",
       "license_name": "MIT",
       "topics": [
@@ -778,9 +639,9 @@
         "llm",
         "openai"
       ],
-      "pushed_at": "2026-12-03T22:19:51Z",
+      "pushed_at": "2026-12-04T09:53:34Z",
       "created_at": "2024-03-13T03:33:31Z",
-      "updated_at": "2026-12-03T23:25:32Z",
+      "updated_at": "2026-12-04T12:07:06Z",
       "matched_keywords": [
         "llm"
       ],
@@ -788,89 +649,16 @@
         "Agent",
         "LLM"
       ],
-      "trend_score": 79.65,
+      "trend_score": 79.66,
       "reason": "已有较高社区关注度；命中 artificial-intelligence, llm 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, LLM 方向。"
-    },
-    {
-      "full_name": "onyx-dot-app/onyx",
-      "html_url": "https://github.com/onyx-dot-app/onyx",
-      "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
-      "stargazers_count": 33647,
-      "forks_count": 4794,
-      "watchers_count": 33647,
-      "open_issues_count": 642,
-      "language": "Python",
-      "license_name": "NOASSERTION",
-      "topics": [
-        "ai",
-        "ai-chat",
-        "chatgpt",
-        "chatui",
-        "enterprise-search",
-        "gen-ai",
-        "information-retrieval",
-        "llm",
-        "llm-ui",
-        "nextjs",
-        "python",
-        "rag",
-        "self-hosted",
-        "vector-search"
-      ],
-      "pushed_at": "2026-12-03T23:27:08Z",
-      "created_at": "2023-04-27T06:04:01Z",
-      "updated_at": "2026-12-03T22:51:30Z",
-      "matched_keywords": [
-        "llm"
-      ],
-      "categories": [
-        "Evaluation",
-        "LLM",
-        "RAG"
-      ],
-      "trend_score": 79.63,
-      "reason": "已有较高社区关注度；命中 ai, llm, rag 等 AI 相关 topic；关键词覆盖 llm；可归入 Evaluation, LLM, RAG 方向。"
-    },
-    {
-      "full_name": "ggml-org/whisper.cpp",
-      "html_url": "https://github.com/ggml-org/whisper.cpp",
-      "description": "Port of OpenAI's Whisper model in C/C++",
-      "stargazers_count": 55855,
-      "forks_count": 6388,
-      "watchers_count": 55855,
-      "open_issues_count": 375,
-      "language": "C++",
-      "license_name": "MIT",
-      "topics": [
-        "inference",
-        "openai",
-        "speech-recognition",
-        "speech-to-text",
-        "transformer",
-        "whisper"
-      ],
-      "pushed_at": "2026-12-01T06:11:25Z",
-      "created_at": "2022-09-25T18:26:37Z",
-      "updated_at": "2026-12-03T23:13:23Z",
-      "matched_keywords": [
-        "whisper"
-      ],
-      "categories": [
-        "Audio",
-        "Inference",
-        "LLM",
-        "Speech"
-      ],
-      "trend_score": 79.41,
-      "reason": "已有较高社区关注度；命中 inference 等 AI 相关 topic；关键词覆盖 whisper；可归入 Audio, Inference, LLM, Speech 方向。"
     },
     {
       "full_name": "bytedance/deer-flow",
       "html_url": "https://github.com/bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "stargazers_count": 86104,
-      "forks_count": 12165,
-      "watchers_count": 86104,
+      "stargazers_count": 86127,
+      "forks_count": 12167,
+      "watchers_count": 86127,
       "open_issues_count": 1000,
       "language": "Python",
       "license_name": "MIT",
@@ -894,9 +682,9 @@
         "superagent",
         "typescript"
       ],
-      "pushed_at": "2026-12-03T23:21:32Z",
+      "pushed_at": "2026-12-04T05:39:51Z",
       "created_at": "2025-05-07T02:50:19Z",
-      "updated_at": "2026-12-03T22:25:12Z",
+      "updated_at": "2026-12-04T12:24:47Z",
       "matched_keywords": [
         "llm"
       ],
@@ -910,42 +698,12 @@
       "reason": "已有较高社区关注度；命中 ai, llm 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, LLM, RAG, Workflow 方向。"
     },
     {
-      "full_name": "datawhalechina/hello-agents",
-      "html_url": "https://github.com/datawhalechina/hello-agents",
-      "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
-      "stargazers_count": 88637,
-      "forks_count": 11077,
-      "watchers_count": 88637,
-      "open_issues_count": 195,
-      "language": "Python",
-      "license_name": "NOASSERTION",
-      "topics": [
-        "agent",
-        "llm",
-        "rag",
-        "tutorial"
-      ],
-      "pushed_at": "2026-12-03T05:36:25Z",
-      "created_at": "2025-09-07T09:50:24Z",
-      "updated_at": "2026-12-03T22:18:09Z",
-      "matched_keywords": [
-        "llm"
-      ],
-      "categories": [
-        "Agent",
-        "LLM",
-        "RAG"
-      ],
-      "trend_score": 79.24,
-      "reason": "已有较高社区关注度；命中 llm, rag 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, LLM, RAG 方向。"
-    },
-    {
       "full_name": "rtk-ai/rtk",
       "html_url": "https://github.com/rtk-ai/rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stargazers_count": 88710,
-      "forks_count": 5723,
-      "watchers_count": 88710,
+      "stargazers_count": 88763,
+      "forks_count": 5727,
+      "watchers_count": 88763,
       "open_issues_count": 1749,
       "language": "Rust",
       "license_name": "Apache-2.0",
@@ -964,9 +722,9 @@
         "rust",
         "token-optimization"
       ],
-      "pushed_at": "2026-12-02T20:23:23Z",
+      "pushed_at": "2026-12-04T12:25:38Z",
       "created_at": "2026-01-22T16:54:16Z",
-      "updated_at": "2026-12-03T23:27:43Z",
+      "updated_at": "2026-12-04T12:32:34Z",
       "matched_keywords": [
         "llm"
       ],
@@ -975,17 +733,17 @@
         "Agent",
         "LLM"
       ],
-      "trend_score": 78.9,
+      "trend_score": 79.24,
       "reason": "已有较高社区关注度；命中 llm 等 AI 相关 topic；关键词覆盖 llm；可归入 AI Coding, Agent, LLM 方向。"
     },
     {
       "full_name": "harry0703/MoneyPrinterTurbo",
       "html_url": "https://github.com/harry0703/MoneyPrinterTurbo",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-      "stargazers_count": 147457,
-      "forks_count": 23809,
-      "watchers_count": 147457,
-      "open_issues_count": 87,
+      "stargazers_count": 147535,
+      "forks_count": 23814,
+      "watchers_count": 147535,
+      "open_issues_count": 86,
       "language": "Python",
       "license_name": "MIT",
       "topics": [
@@ -1006,7 +764,7 @@
       ],
       "pushed_at": "2026-12-03T23:10:06Z",
       "created_at": "2024-03-11T02:57:34Z",
-      "updated_at": "2026-12-03T23:22:09Z",
+      "updated_at": "2026-12-04T12:38:53Z",
       "matched_keywords": [
         "llm"
       ],
@@ -1024,10 +782,10 @@
       "full_name": "paperclipai/paperclip",
       "html_url": "https://github.com/paperclipai/paperclip",
       "description": "The open-source app everyone uses to manage agents at work",
-      "stargazers_count": 119225,
-      "forks_count": 19868,
-      "watchers_count": 119225,
-      "open_issues_count": 6942,
+      "stargazers_count": 119380,
+      "forks_count": 19894,
+      "watchers_count": 119380,
+      "open_issues_count": 6967,
       "language": "TypeScript",
       "license_name": "MIT",
       "topics": [
@@ -1052,9 +810,9 @@
         "project-management",
         "workflow-automation"
       ],
-      "pushed_at": "2026-12-03T23:12:51Z",
+      "pushed_at": "2026-12-04T10:22:38Z",
       "created_at": "2026-03-02T15:01:51Z",
-      "updated_at": "2026-12-03T23:18:48Z",
+      "updated_at": "2026-12-04T12:39:17Z",
       "matched_keywords": [
         "llm"
       ],
@@ -1071,10 +829,10 @@
       "full_name": "ollama/ollama",
       "html_url": "https://github.com/ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "stargazers_count": 189015,
-      "forks_count": 19372,
-      "watchers_count": 189015,
-      "open_issues_count": 4932,
+      "stargazers_count": 189088,
+      "forks_count": 19384,
+      "watchers_count": 189088,
+      "open_issues_count": 4941,
       "language": "Go",
       "license_name": "MIT",
       "topics": [
@@ -1093,9 +851,9 @@
         "ollama",
         "qwen"
       ],
-      "pushed_at": "2026-12-03T23:07:23Z",
+      "pushed_at": "2026-12-04T09:48:48Z",
       "created_at": "2023-06-26T19:39:32Z",
-      "updated_at": "2026-12-03T23:24:15Z",
+      "updated_at": "2026-12-04T12:36:16Z",
       "matched_keywords": [
         "llm"
       ],
@@ -1107,13 +865,85 @@
       "reason": "已有较高社区关注度；命中 llm 等 AI 相关 topic；关键词覆盖 llm；可归入 Inference, LLM 方向。"
     },
     {
+      "full_name": "AstrBotDevs/AstrBot",
+      "html_url": "https://github.com/AstrBotDevs/AstrBot",
+      "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
+      "stargazers_count": 47943,
+      "forks_count": 3741,
+      "watchers_count": 47943,
+      "open_issues_count": 1345,
+      "language": "Python",
+      "license_name": "AGPL-3.0",
+      "topics": [
+        "agent",
+        "ai",
+        "astrbot",
+        "chatbot",
+        "chatgpt",
+        "discord",
+        "docker",
+        "gemini",
+        "gpt",
+        "llama",
+        "llm",
+        "mcp",
+        "openai",
+        "python",
+        "qq",
+        "qqbot",
+        "telegram"
+      ],
+      "pushed_at": "2026-12-04T12:31:30Z",
+      "created_at": "2022-12-08T13:27:46Z",
+      "updated_at": "2026-12-04T12:39:56Z",
+      "matched_keywords": [
+        "llm"
+      ],
+      "categories": [
+        "Agent",
+        "LLM"
+      ],
+      "trend_score": 78.53,
+      "reason": "已有较高社区关注度；命中 ai, llm 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, LLM 方向。"
+    },
+    {
+      "full_name": "datawhalechina/hello-agents",
+      "html_url": "https://github.com/datawhalechina/hello-agents",
+      "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+      "stargazers_count": 88706,
+      "forks_count": 11097,
+      "watchers_count": 88706,
+      "open_issues_count": 195,
+      "language": "Python",
+      "license_name": "NOASSERTION",
+      "topics": [
+        "agent",
+        "llm",
+        "rag",
+        "tutorial"
+      ],
+      "pushed_at": "2026-12-03T05:36:25Z",
+      "created_at": "2025-09-07T09:50:24Z",
+      "updated_at": "2026-12-04T12:25:11Z",
+      "matched_keywords": [
+        "llm"
+      ],
+      "categories": [
+        "Agent",
+        "LLM",
+        "RAG"
+      ],
+      "trend_score": 78.45,
+      "reason": "已有较高社区关注度；命中 llm, rag 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, LLM, RAG 方向。"
+    },
+    {
       "full_name": "browser-use/browser-use",
       "html_url": "https://github.com/browser-use/browser-use",
       "description": "Browser Use: open source browser agent infrastructure",
-      "stargazers_count": 122698,
-      "forks_count": 13735,
-      "watchers_count": 122698,
-      "open_issues_count": 593,
+      "stargazers_count": 122726,
+      "forks_count": 13744,
+      "watchers_count": 122726,
+      "open_issues_count": 590,
       "language": "Python",
       "license_name": "MIT",
       "topics": [
@@ -1135,9 +965,9 @@
         "web-automation",
         "web-scraping"
       ],
-      "pushed_at": "2026-12-03T03:44:48Z",
+      "pushed_at": "2026-12-04T11:49:11Z",
       "created_at": "2024-10-31T16:00:56Z",
-      "updated_at": "2026-12-03T23:07:29Z",
+      "updated_at": "2026-12-04T12:33:34Z",
       "matched_keywords": [
         "llm"
       ],
@@ -1150,13 +980,133 @@
       "reason": "已有较高社区关注度；命中 llm 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, Automation, LLM 方向。"
     },
     {
+      "full_name": "CherryHQ/cherry-studio",
+      "html_url": "https://github.com/CherryHQ/cherry-studio",
+      "description": "Your AI workspace for models, agents, and productivity.",
+      "stargazers_count": 54124,
+      "forks_count": 5323,
+      "watchers_count": 54124,
+      "open_issues_count": 3349,
+      "language": "TypeScript",
+      "license_name": "AGPL-3.0",
+      "topics": [
+        "agent-skills",
+        "agent-workspace",
+        "agentic-workspace",
+        "ai-agents",
+        "ai-models",
+        "ai-productivity",
+        "ai-workspace",
+        "computer-use",
+        "llm",
+        "mcp",
+        "mcp-client",
+        "ollama",
+        "rag"
+      ],
+      "pushed_at": "2026-12-04T12:33:36Z",
+      "created_at": "2024-05-24T01:56:26Z",
+      "updated_at": "2026-12-04T12:38:41Z",
+      "matched_keywords": [
+        "llm"
+      ],
+      "categories": [
+        "Agent",
+        "Inference",
+        "LLM",
+        "RAG"
+      ],
+      "trend_score": 76.63,
+      "reason": "已有较高社区关注度；命中 llm, rag 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, Inference, LLM, RAG 方向。"
+    },
+    {
+      "full_name": "mastra-ai/mastra",
+      "html_url": "https://github.com/mastra-ai/mastra",
+      "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+      "stargazers_count": 30007,
+      "forks_count": 3175,
+      "watchers_count": 30007,
+      "open_issues_count": 757,
+      "language": "TypeScript",
+      "license_name": "NOASSERTION",
+      "topics": [
+        "agents",
+        "ai",
+        "chatbots",
+        "evals",
+        "javascript",
+        "llm",
+        "mcp",
+        "nextjs",
+        "nodejs",
+        "reactjs",
+        "tts",
+        "typescript",
+        "workflows"
+      ],
+      "pushed_at": "2026-12-04T12:31:22Z",
+      "created_at": "2024-08-06T20:44:31Z",
+      "updated_at": "2026-12-04T12:34:51Z",
+      "matched_keywords": [
+        "llm"
+      ],
+      "categories": [
+        "Agent",
+        "Evaluation",
+        "LLM",
+        "Speech",
+        "Workflow"
+      ],
+      "trend_score": 75.85,
+      "reason": "已有较高社区关注度；命中 agents, ai, llm 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, Evaluation, LLM, Speech 方向。"
+    },
+    {
+      "full_name": "PaddlePaddle/PaddleOCR",
+      "html_url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+      "stargazers_count": 93757,
+      "forks_count": 11753,
+      "watchers_count": 93757,
+      "open_issues_count": 301,
+      "language": "Python",
+      "license_name": "Apache-2.0",
+      "topics": [
+        "ai4science",
+        "chineseocr",
+        "document-parsing",
+        "document-translation",
+        "kie",
+        "ocr",
+        "paddleocr-vl",
+        "pdf-extractor-rag",
+        "pdf-parser",
+        "pdf2markdown",
+        "pp-ocr",
+        "pp-structure",
+        "rag"
+      ],
+      "pushed_at": "2026-12-03T07:14:18Z",
+      "created_at": "2020-05-08T10:38:16Z",
+      "updated_at": "2026-12-04T12:35:25Z",
+      "matched_keywords": [
+        "llm"
+      ],
+      "categories": [
+        "LLM",
+        "RAG",
+        "Vision"
+      ],
+      "trend_score": 75.49,
+      "reason": "已有较高社区关注度；命中 rag 等 AI 相关 topic；关键词覆盖 llm；可归入 LLM, RAG, Vision 方向。"
+    },
+    {
       "full_name": "yamadashy/repomix",
       "html_url": "https://github.com/yamadashy/repomix",
       "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.",
-      "stargazers_count": 29600,
-      "forks_count": 1668,
-      "watchers_count": 29600,
-      "open_issues_count": 184,
+      "stargazers_count": 29606,
+      "forks_count": 1667,
+      "watchers_count": 29606,
+      "open_issues_count": 186,
       "language": "TypeScript",
       "license_name": "MIT",
       "topics": [
@@ -1183,7 +1133,7 @@
       ],
       "pushed_at": "2026-12-02T15:29:53Z",
       "created_at": "2024-07-13T07:11:32Z",
-      "updated_at": "2026-12-03T22:39:02Z",
+      "updated_at": "2026-12-04T12:32:06Z",
       "matched_keywords": [
         "language model",
         "large language model"
@@ -1191,412 +1141,17 @@
       "categories": [
         "LLM"
       ],
-      "trend_score": 76.95,
+      "trend_score": 75.48,
       "reason": "已有较高社区关注度；命中 ai, artificial-intelligence, generative-ai, llm 等 AI 相关 topic；关键词覆盖 language model, large language model；可归入 LLM 方向。"
-    },
-    {
-      "full_name": "NVIDIA-NeMo/Speech",
-      "html_url": "https://github.com/NVIDIA-NeMo/Speech",
-      "description": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and Text-to-Speech)",
-      "stargazers_count": 18813,
-      "forks_count": 3706,
-      "watchers_count": 18813,
-      "open_issues_count": 436,
-      "language": "Python",
-      "license_name": "Apache-2.0",
-      "topics": [
-        "asr",
-        "deeplearning",
-        "generative-ai",
-        "machine-translation",
-        "neural-networks",
-        "speaker-diariazation",
-        "speaker-recognition",
-        "speech-synthesis",
-        "speech-translation",
-        "tts"
-      ],
-      "pushed_at": "2026-12-03T23:16:18Z",
-      "created_at": "2019-08-05T20:16:42Z",
-      "updated_at": "2026-12-03T18:20:32Z",
-      "matched_keywords": [
-        "asr",
-        "language model",
-        "large language model"
-      ],
-      "categories": [
-        "Audio",
-        "LLM",
-        "Multimodal",
-        "Speech"
-      ],
-      "trend_score": 76.67,
-      "reason": "已有较高社区关注度；命中 generative-ai 等 AI 相关 topic；关键词覆盖 asr, language model, large language model；可归入 Audio, LLM, Multimodal, Speech 方向。"
-    },
-    {
-      "full_name": "CherryHQ/cherry-studio",
-      "html_url": "https://github.com/CherryHQ/cherry-studio",
-      "description": "Your AI workspace for models, agents, and productivity.",
-      "stargazers_count": 54096,
-      "forks_count": 5321,
-      "watchers_count": 54096,
-      "open_issues_count": 3322,
-      "language": "TypeScript",
-      "license_name": "AGPL-3.0",
-      "topics": [
-        "agent-skills",
-        "agent-workspace",
-        "agentic-workspace",
-        "ai-agents",
-        "ai-models",
-        "ai-productivity",
-        "ai-workspace",
-        "computer-use",
-        "llm",
-        "mcp",
-        "mcp-client",
-        "ollama",
-        "rag"
-      ],
-      "pushed_at": "2026-12-03T23:14:12Z",
-      "created_at": "2024-05-24T01:56:26Z",
-      "updated_at": "2026-12-03T23:20:55Z",
-      "matched_keywords": [
-        "llm"
-      ],
-      "categories": [
-        "Agent",
-        "Inference",
-        "LLM",
-        "RAG"
-      ],
-      "trend_score": 76.63,
-      "reason": "已有较高社区关注度；命中 llm, rag 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, Inference, LLM, RAG 方向。"
-    },
-    {
-      "full_name": "debpalash/VoiceStudio",
-      "html_url": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "stargazers_count": 122267,
-      "forks_count": 13672,
-      "watchers_count": 122267,
-      "open_issues_count": 18,
-      "language": "Python",
-      "license_name": "AGPL-3.0",
-      "topics": [
-        "ai",
-        "audiobook",
-        "cuda",
-        "dubbing",
-        "elevenlabs-alternative",
-        "huggingface",
-        "local-first",
-        "mlx",
-        "omnivoice-studio",
-        "speech-to-text",
-        "text-to-speech",
-        "transcription",
-        "translate",
-        "tts",
-        "voice-ai",
-        "voice-cloning",
-        "voice-generation",
-        "voicestudio",
-        "workflow"
-      ],
-      "pushed_at": "2026-12-03T23:13:07Z",
-      "created_at": "2026-04-09T21:40:26Z",
-      "updated_at": "2026-12-03T23:27:19Z",
-      "matched_keywords": [
-        "voice cloning"
-      ],
-      "categories": [
-        "Audio",
-        "Speech",
-        "Video",
-        "Workflow"
-      ],
-      "trend_score": 76.52,
-      "reason": "已有较高社区关注度；命中 ai 等 AI 相关 topic；关键词覆盖 voice cloning；可归入 Audio, Speech, Video, Workflow 方向。"
-    },
-    {
-      "full_name": "modelscope/FunASR",
-      "html_url": "https://github.com/modelscope/FunASR",
-      "description": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.",
-      "stargazers_count": 21210,
-      "forks_count": 2156,
-      "watchers_count": 21210,
-      "open_issues_count": 72,
-      "language": "Python",
-      "license_name": "MIT",
-      "topics": [
-        "asr",
-        "audio",
-        "chinese",
-        "emotion-recognition",
-        "funasr",
-        "mcp-server",
-        "multilingual-asr",
-        "openai-compatible-api",
-        "paraformer",
-        "punctuation",
-        "pytorch",
-        "real-time-asr",
-        "speaker-diarization",
-        "speech-recognition",
-        "speech-to-text",
-        "streaming-asr",
-        "transcription",
-        "vllm",
-        "voice-activity-detection",
-        "whisper-alternative"
-      ],
-      "pushed_at": "2026-12-02T09:12:26Z",
-      "created_at": "2022-11-24T02:28:11Z",
-      "updated_at": "2026-12-03T15:44:16Z",
-      "matched_keywords": [
-        "asr",
-        "speaker diarization"
-      ],
-      "categories": [
-        "Audio",
-        "Inference",
-        "LLM",
-        "Serving",
-        "Speech"
-      ],
-      "trend_score": 76.33,
-      "reason": "已有较高社区关注度；关键词覆盖 asr, speaker diarization；可归入 Audio, Inference, LLM, Serving 方向。"
-    },
-    {
-      "full_name": "JuliusBrussee/caveman",
-      "html_url": "https://github.com/JuliusBrussee/caveman",
-      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-      "stargazers_count": 124714,
-      "forks_count": 7307,
-      "watchers_count": 124714,
-      "open_issues_count": 146,
-      "language": "Go",
-      "license_name": "Apache-2.0",
-      "topics": [
-        "ai",
-        "anthropic",
-        "caveman",
-        "claude",
-        "claude-code",
-        "llm",
-        "meme",
-        "prompt-engineering",
-        "skill",
-        "tokens"
-      ],
-      "pushed_at": "2026-12-01T21:56:58Z",
-      "created_at": "2026-04-04T10:03:00Z",
-      "updated_at": "2026-12-03T23:25:52Z",
-      "matched_keywords": [
-        "llm"
-      ],
-      "categories": [
-        "AI Coding",
-        "Agent",
-        "LLM"
-      ],
-      "trend_score": 76.14,
-      "reason": "已有较高社区关注度；命中 ai, llm 等 AI 相关 topic；关键词覆盖 llm；可归入 AI Coding, Agent, LLM 方向。"
-    },
-    {
-      "full_name": "PaddlePaddle/PaddleOCR",
-      "html_url": "https://github.com/PaddlePaddle/PaddleOCR",
-      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
-      "stargazers_count": 93713,
-      "forks_count": 11745,
-      "watchers_count": 93713,
-      "open_issues_count": 301,
-      "language": "Python",
-      "license_name": "Apache-2.0",
-      "topics": [
-        "ai4science",
-        "chineseocr",
-        "document-parsing",
-        "document-translation",
-        "kie",
-        "ocr",
-        "paddleocr-vl",
-        "pdf-extractor-rag",
-        "pdf-parser",
-        "pdf2markdown",
-        "pp-ocr",
-        "pp-structure",
-        "rag"
-      ],
-      "pushed_at": "2026-12-03T07:14:18Z",
-      "created_at": "2020-05-08T10:38:16Z",
-      "updated_at": "2026-12-03T23:11:26Z",
-      "matched_keywords": [
-        "llm"
-      ],
-      "categories": [
-        "LLM",
-        "RAG",
-        "Vision"
-      ],
-      "trend_score": 76.1,
-      "reason": "已有较高社区关注度；命中 rag 等 AI 相关 topic；关键词覆盖 llm；可归入 LLM, RAG, Vision 方向。"
-    },
-    {
-      "full_name": "BaaRai/ARTEX",
-      "html_url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "stargazers_count": 31198,
-      "forks_count": 11142,
-      "watchers_count": 31198,
-      "open_issues_count": 102,
-      "language": "Go",
-      "license_name": "AGPL-3.0",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "artex",
-        "autonomous-agents",
-        "bug-bounty",
-        "docker",
-        "golang",
-        "linux",
-        "llm",
-        "mcp",
-        "nextjs",
-        "penetration-testing",
-        "pentest",
-        "postgresql",
-        "rea",
-        "red-team",
-        "security",
-        "security-automation",
-        "sqlite",
-        "typescript"
-      ],
-      "pushed_at": "2026-12-03T23:25:05Z",
-      "created_at": "2026-10-08T21:14:39Z",
-      "updated_at": "2026-12-03T23:27:21Z",
-      "matched_keywords": [
-        "llm"
-      ],
-      "categories": [
-        "AI Security",
-        "Agent",
-        "Automation",
-        "LLM"
-      ],
-      "trend_score": 76.07,
-      "reason": "已有较高社区关注度；命中 ai, llm 等 AI 相关 topic；关键词覆盖 llm；可归入 AI Security, Agent, Automation, LLM 方向。"
-    },
-    {
-      "full_name": "affaan-m/ECC",
-      "html_url": "https://github.com/affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stargazers_count": 315909,
-      "forks_count": 46292,
-      "watchers_count": 315909,
-      "open_issues_count": 275,
-      "language": "JavaScript",
-      "license_name": "MIT",
-      "topics": [
-        "ai-agents",
-        "anthropic",
-        "claude",
-        "claude-code",
-        "developer-tools",
-        "llm",
-        "mcp",
-        "productivity"
-      ],
-      "pushed_at": "2026-12-01T22:33:12Z",
-      "created_at": "2026-01-18T00:51:51Z",
-      "updated_at": "2026-12-03T23:25:37Z",
-      "matched_keywords": [
-        "llm"
-      ],
-      "categories": [
-        "AI Security",
-        "Agent",
-        "LLM",
-        "Memory"
-      ],
-      "trend_score": 75.93,
-      "reason": "已有较高社区关注度；命中 llm 等 AI 相关 topic；关键词覆盖 llm；可归入 AI Security, Agent, LLM, Memory 方向。"
-    },
-    {
-      "full_name": "TauricResearch/TradingAgents",
-      "html_url": "https://github.com/TauricResearch/TradingAgents",
-      "description": "TradingAgents: Towards Agentic Finance Research",
-      "stargazers_count": 124617,
-      "forks_count": 23828,
-      "watchers_count": 124617,
-      "open_issues_count": 164,
-      "language": "TypeScript",
-      "license_name": "Apache-2.0",
-      "topics": [
-        "agent",
-        "finance",
-        "llm",
-        "multiagent",
-        "trading"
-      ],
-      "pushed_at": "2026-12-01T22:10:33Z",
-      "created_at": "2024-12-28T03:31:08Z",
-      "updated_at": "2026-12-03T23:19:47Z",
-      "matched_keywords": [
-        "llm"
-      ],
-      "categories": [
-        "Agent",
-        "LLM"
-      ],
-      "trend_score": 75.89,
-      "reason": "已有较高社区关注度；命中 llm 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, LLM 方向。"
-    },
-    {
-      "full_name": "jamiepine/voicebox",
-      "html_url": "https://github.com/jamiepine/voicebox",
-      "description": "The open-source AI voice studio. Clone, dictate, create.",
-      "stargazers_count": 61763,
-      "forks_count": 7825,
-      "watchers_count": 61763,
-      "open_issues_count": 529,
-      "language": "Python",
-      "license_name": "MIT",
-      "topics": [
-        "ai",
-        "cuda",
-        "mlx",
-        "qwen3-tts",
-        "qwen3-tts-ui",
-        "voice-ai",
-        "voice-clone",
-        "whisper"
-      ],
-      "pushed_at": "2026-12-03T15:46:32Z",
-      "created_at": "2026-01-25T12:27:03Z",
-      "updated_at": "2026-12-03T23:23:27Z",
-      "matched_keywords": [
-        "whisper"
-      ],
-      "categories": [
-        "Audio",
-        "LLM",
-        "Speech"
-      ],
-      "trend_score": 75.81,
-      "reason": "已有较高社区关注度；命中 ai 等 AI 相关 topic；关键词覆盖 whisper；可归入 Audio, LLM, Speech 方向。"
     },
     {
       "full_name": "Ebony-Vinyl/dsh-our-free-model",
       "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "stargazers_count": 93622,
-      "forks_count": 2666,
-      "watchers_count": 93622,
-      "open_issues_count": 135,
+      "stargazers_count": 94041,
+      "forks_count": 2673,
+      "watchers_count": 94041,
+      "open_issues_count": 137,
       "language": "JavaScript",
       "license_name": "NOASSERTION",
       "topics": [
@@ -1611,9 +1166,9 @@
         "model-provider",
         "openai-compatible"
       ],
-      "pushed_at": "2026-12-03T16:00:49Z",
+      "pushed_at": "2026-12-04T09:00:34Z",
       "created_at": "2026-09-24T16:17:19Z",
-      "updated_at": "2026-12-03T23:24:25Z",
+      "updated_at": "2026-12-04T12:37:32Z",
       "matched_keywords": [
         "llm"
       ],
@@ -1621,16 +1176,16 @@
         "Agent",
         "LLM"
       ],
-      "trend_score": 75.45,
+      "trend_score": 75.47,
       "reason": "已有较高社区关注度；命中 llm 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, LLM 方向。"
     },
     {
       "full_name": "opendatalab/MinerU",
       "html_url": "https://github.com/opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "stargazers_count": 84697,
+      "stargazers_count": 84724,
       "forks_count": 6989,
-      "watchers_count": 84697,
+      "watchers_count": 84724,
       "open_issues_count": 19,
       "language": "Python",
       "license_name": "NOASSERTION",
@@ -1652,9 +1207,9 @@
         "python",
         "xlsx"
       ],
-      "pushed_at": "2026-12-03T18:29:01Z",
+      "pushed_at": "2026-12-04T12:26:24Z",
       "created_at": "2024-02-29T08:52:34Z",
-      "updated_at": "2026-12-03T21:33:34Z",
+      "updated_at": "2026-12-04T12:33:16Z",
       "matched_keywords": [
         "llm"
       ],
@@ -1669,52 +1224,49 @@
       "reason": "已有较高社区关注度；关键词覆盖 llm；可归入 Agent, LLM, RAG, Vision 方向。"
     },
     {
-      "full_name": "QuentinFuxa/WhisperLiveKit",
-      "html_url": "https://github.com/QuentinFuxa/WhisperLiveKit",
-      "description": "Real-time, local speech-to-text with streaming ASR, speaker diarization, translation, and OpenAI/Deepgram-compatible APIs.",
-      "stargazers_count": 11327,
-      "forks_count": 1171,
-      "watchers_count": 11327,
-      "open_issues_count": 10,
-      "language": "Python",
+      "full_name": "JuliusBrussee/caveman",
+      "html_url": "https://github.com/JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "stargazers_count": 124823,
+      "forks_count": 7312,
+      "watchers_count": 124823,
+      "open_issues_count": 146,
+      "language": "Go",
       "license_name": "Apache-2.0",
       "topics": [
-        "automatic-speech-recognition",
-        "fastapi",
-        "python",
-        "pytorch",
-        "real-time",
-        "speaker-diarization",
-        "speech-recognition",
-        "speech-to-text",
-        "streaming",
-        "translation",
-        "websocket",
-        "whisper"
+        "ai",
+        "anthropic",
+        "caveman",
+        "claude",
+        "claude-code",
+        "llm",
+        "meme",
+        "prompt-engineering",
+        "skill",
+        "tokens"
       ],
-      "pushed_at": "2026-12-03T19:23:19Z",
-      "created_at": "2024-12-19T10:49:09Z",
-      "updated_at": "2026-12-03T18:10:34Z",
+      "pushed_at": "2026-12-01T21:56:58Z",
+      "created_at": "2026-04-04T10:03:00Z",
+      "updated_at": "2026-12-04T12:41:31Z",
       "matched_keywords": [
-        "asr",
-        "speaker diarization",
-        "whisper"
+        "llm"
       ],
       "categories": [
-        "Audio",
-        "Speech"
+        "AI Coding",
+        "Agent",
+        "LLM"
       ],
-      "trend_score": 75.08,
-      "reason": "已有较高社区关注度；关键词覆盖 asr, speaker diarization, whisper；可归入 Audio, Speech 方向。"
+      "trend_score": 74.67,
+      "reason": "已有较高社区关注度；命中 ai, llm 等 AI 相关 topic；关键词覆盖 llm；可归入 AI Coding, Agent, LLM 方向。"
     },
     {
       "full_name": "Tencent/WeKnora",
       "html_url": "https://github.com/Tencent/WeKnora",
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
-      "stargazers_count": 38773,
-      "forks_count": 5493,
-      "watchers_count": 38773,
-      "open_issues_count": 1394,
+      "stargazers_count": 38848,
+      "forks_count": 5500,
+      "watchers_count": 38848,
+      "open_issues_count": 1449,
       "language": "Go",
       "license_name": "NOASSERTION",
       "topics": [
@@ -1741,7 +1293,7 @@
       ],
       "pushed_at": "2026-12-03T09:47:35Z",
       "created_at": "2025-07-22T08:01:23Z",
-      "updated_at": "2026-12-03T23:24:22Z",
+      "updated_at": "2026-12-04T12:42:05Z",
       "matched_keywords": [
         "open source llm"
       ],
@@ -1755,194 +1307,208 @@
         "RAG",
         "Reasoning"
       ],
-      "trend_score": 74.86,
+      "trend_score": 74.54,
       "reason": "已有较高社区关注度；命中 ai, generative-ai, llm, rag 等 AI 相关 topic；关键词覆盖 open source llm；可归入 AI Coding, Agent, Embedding, Evaluation 方向。"
     },
     {
-      "full_name": "huggingface/diffusers",
-      "html_url": "https://github.com/huggingface/diffusers",
-      "description": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.",
-      "stargazers_count": 35011,
-      "forks_count": 7532,
-      "watchers_count": 35011,
-      "open_issues_count": 1678,
-      "language": "Python",
-      "license_name": "Apache-2.0",
+      "full_name": "affaan-m/ECC",
+      "html_url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stargazers_count": 316260,
+      "forks_count": 46322,
+      "watchers_count": 316260,
+      "open_issues_count": 279,
+      "language": "JavaScript",
+      "license_name": "MIT",
       "topics": [
-        "deep-learning",
-        "diffusion",
-        "flux",
-        "image-generation",
-        "image2image",
-        "image2video",
-        "latent-diffusion-models",
-        "pytorch",
-        "qwen-image",
-        "score-based-generative-modeling",
-        "stable-diffusion",
-        "stable-diffusion-diffusers",
-        "text2image",
-        "text2video",
-        "video2video"
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
       ],
-      "pushed_at": "2026-12-03T10:13:57Z",
-      "created_at": "2022-05-30T16:04:02Z",
-      "updated_at": "2026-12-03T23:27:17Z",
+      "pushed_at": "2026-12-01T22:33:12Z",
+      "created_at": "2026-01-18T00:51:51Z",
+      "updated_at": "2026-12-04T12:38:19Z",
       "matched_keywords": [
-        "audio generation"
+        "llm"
       ],
       "categories": [
-        "Audio",
-        "Diffusion",
+        "AI Security",
+        "Agent",
         "LLM",
-        "Speech",
-        "Video"
+        "Memory"
       ],
-      "trend_score": 74.23,
-      "reason": "已有较高社区关注度；命中 deep-learning, diffusion 等 AI 相关 topic；关键词覆盖 audio generation；可归入 Audio, Diffusion, LLM, Speech 方向。"
+      "trend_score": 74.46,
+      "reason": "已有较高社区关注度；命中 llm 等 AI 相关 topic；关键词覆盖 llm；可归入 AI Security, Agent, LLM, Memory 方向。"
     },
     {
-      "full_name": "unclecode/crawl4ai",
-      "html_url": "https://github.com/unclecode/crawl4ai",
-      "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
-      "stargazers_count": 88454,
-      "forks_count": 9246,
-      "watchers_count": 88454,
-      "open_issues_count": 386,
-      "language": "Python",
+      "full_name": "TauricResearch/TradingAgents",
+      "html_url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "stargazers_count": 124751,
+      "forks_count": 23851,
+      "watchers_count": 124751,
+      "open_issues_count": 165,
+      "language": "TypeScript",
       "license_name": "Apache-2.0",
       "topics": [
-        "ai",
-        "ai-agents",
-        "crawl4ai-cloud",
-        "crawler",
-        "data-extraction",
+        "agent",
+        "finance",
         "llm",
-        "markdown",
-        "mcp",
-        "open-source",
-        "playwright",
-        "python",
-        "rag",
-        "scraper",
-        "web-crawler",
-        "web-crawling",
-        "web-scraping"
+        "multiagent",
+        "trading"
       ],
-      "pushed_at": "2026-11-30T11:27:36Z",
-      "created_at": "2024-05-09T09:48:50Z",
-      "updated_at": "2026-12-03T23:08:22Z",
+      "pushed_at": "2026-12-01T22:10:33Z",
+      "created_at": "2024-12-28T03:31:08Z",
+      "updated_at": "2026-12-04T12:41:59Z",
       "matched_keywords": [
         "llm"
       ],
       "categories": [
         "Agent",
-        "Data Engineering",
-        "LLM",
-        "RAG"
+        "LLM"
       ],
-      "trend_score": 74.09,
-      "reason": "已有较高社区关注度；命中 ai, llm, rag 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, Data Engineering, LLM, RAG 方向。"
+      "trend_score": 74.41,
+      "reason": "已有较高社区关注度；命中 llm 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, LLM 方向。"
     },
     {
-      "full_name": "tt-a1i/archify",
-      "html_url": "https://github.com/tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "stargazers_count": 102944,
-      "forks_count": 7038,
-      "watchers_count": 102944,
-      "open_issues_count": 374,
-      "language": "JavaScript",
+      "full_name": "vllm-project/semantic-router",
+      "html_url": "https://github.com/vllm-project/semantic-router",
+      "description": "An open, programmable decision layer for models and compute.",
+      "stargazers_count": 6626,
+      "forks_count": 1182,
+      "watchers_count": 6626,
+      "open_issues_count": 724,
+      "language": "Go",
       "license_name": "Apache-2.0",
       "topics": [
-        "agent-skills",
-        "ai-agents",
-        "architecture-diagram",
-        "claude-code",
-        "claude-skills",
-        "code-analysis",
-        "codex",
-        "coding-agents",
-        "deepseek-harness",
-        "developer-tools",
-        "diagrams",
-        "diagrams-as-code",
-        "dsh-plugin",
-        "flowchart",
+        "ai-gateway",
+        "guardrails",
+        "inference",
+        "kubernetes",
         "llm",
-        "mermaid",
-        "opencode",
-        "software-architecture",
-        "system-design",
-        "visualization"
+        "llmrouter",
+        "mixture-of-models",
+        "pytorch",
+        "semantic-router",
+        "transformer",
+        "vllm"
       ],
-      "pushed_at": "2026-12-01T15:08:30Z",
-      "created_at": "2026-04-15T05:27:37Z",
-      "updated_at": "2026-12-03T23:27:41Z",
+      "pushed_at": "2026-12-04T12:31:51Z",
+      "created_at": "2025-08-26T21:49:50Z",
+      "updated_at": "2026-12-04T12:09:28Z",
+      "matched_keywords": [
+        "llm"
+      ],
+      "categories": [
+        "AI Infra",
+        "AI Security",
+        "Inference",
+        "LLM"
+      ],
+      "trend_score": 73.97,
+      "reason": "社区关注度正在形成规模；命中 inference, llm 等 AI 相关 topic；关键词覆盖 llm；可归入 AI Infra, AI Security, Inference, LLM 方向。"
+    },
+    {
+      "full_name": "yetone/magpie",
+      "html_url": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "stargazers_count": 45625,
+      "forks_count": 4196,
+      "watchers_count": 45625,
+      "open_issues_count": 6010,
+      "language": "Go",
+      "license_name": "MIT",
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "gemini-cli",
+        "github-copilot",
+        "glm",
+        "kimi",
+        "linux",
+        "llm",
+        "llm-gateway",
+        "macos",
+        "windows"
+      ],
+      "pushed_at": "2026-12-04T12:42:04Z",
+      "created_at": "2026-09-23T16:22:35Z",
+      "updated_at": "2026-12-04T12:38:16Z",
       "matched_keywords": [
         "llm"
       ],
       "categories": [
         "AI Coding",
         "Agent",
-        "LLM",
-        "Video"
+        "LLM"
       ],
-      "trend_score": 73.52,
-      "reason": "已有较高社区关注度；命中 llm 等 AI 相关 topic；关键词覆盖 llm；可归入 AI Coding, Agent, LLM, Video 方向。"
+      "trend_score": 73.95,
+      "reason": "已有较高社区关注度；命中 llm 等 AI 相关 topic；关键词覆盖 llm；可归入 AI Coding, Agent, LLM 方向。"
     },
     {
-      "full_name": "kortix-ai/CompanyOS",
-      "html_url": "https://github.com/kortix-ai/CompanyOS",
-      "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
-      "stargazers_count": 20857,
-      "forks_count": 3484,
-      "watchers_count": 20857,
-      "open_issues_count": 83,
+      "full_name": "langfuse/langfuse",
+      "html_url": "https://github.com/langfuse/langfuse",
+      "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+      "stargazers_count": 38211,
+      "forks_count": 4382,
+      "watchers_count": 38211,
+      "open_issues_count": 1257,
       "language": "TypeScript",
       "license_name": "NOASSERTION",
       "topics": [
-        "agent-orchestration",
-        "agent-platform",
-        "agentic-ai",
-        "ai",
-        "ai-agents",
-        "ai-assistant",
-        "ai-workspace",
-        "company-as-code",
-        "company-operating-system",
-        "company-os",
-        "companyos",
-        "enterprise-ai",
+        "ai-gateway",
+        "analytics",
+        "evaluation",
+        "gateway",
+        "langchain",
+        "large-language-models",
+        "llama-index",
         "llm",
-        "mcp",
-        "multi-agent",
+        "llm-evaluation",
+        "llm-gateway",
+        "llm-observability",
+        "llmops",
+        "monitoring",
+        "observability",
         "open-source",
-        "self-hosted",
-        "self-hosted-ai"
+        "openai",
+        "playground",
+        "prompt-engineering",
+        "prompt-management",
+        "self-hosted"
       ],
-      "pushed_at": "2026-12-03T23:27:24Z",
-      "created_at": "2024-10-05T17:01:01Z",
-      "updated_at": "2026-12-03T22:51:34Z",
+      "pushed_at": "2026-12-04T12:42:15Z",
+      "created_at": "2023-05-18T17:47:09Z",
+      "updated_at": "2026-12-04T12:14:52Z",
       "matched_keywords": [
         "llm"
       ],
       "categories": [
         "Agent",
+        "Evaluation",
         "LLM",
-        "Memory"
+        "MLOps"
       ],
-      "trend_score": 73.09,
-      "reason": "已有较高社区关注度；命中 ai, llm 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, LLM, Memory 方向。"
+      "trend_score": 73.48,
+      "reason": "已有较高社区关注度；命中 llm 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, Evaluation, LLM, MLOps 方向。"
     },
     {
       "full_name": "Unstructured-IO/unstructured",
       "html_url": "https://github.com/Unstructured-IO/unstructured",
       "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
       "stargazers_count": 15817,
-      "forks_count": 1415,
+      "forks_count": 1416,
       "watchers_count": 15817,
-      "open_issues_count": 475,
+      "open_issues_count": 477,
       "language": "HTML",
       "license_name": "Apache-2.0",
       "topics": [
@@ -1988,18 +1554,18 @@
       "full_name": "ggml-org/llama.cpp",
       "html_url": "https://github.com/ggml-org/llama.cpp",
       "description": "LLM inference in C/C++",
-      "stargazers_count": 137162,
-      "forks_count": 26472,
-      "watchers_count": 137162,
-      "open_issues_count": 2770,
+      "stargazers_count": 137238,
+      "forks_count": 26508,
+      "watchers_count": 137238,
+      "open_issues_count": 2783,
       "language": "C++",
       "license_name": "MIT",
       "topics": [
         "ggml"
       ],
-      "pushed_at": "2026-12-03T23:24:40Z",
+      "pushed_at": "2026-12-04T12:41:06Z",
       "created_at": "2023-03-10T18:58:00Z",
-      "updated_at": "2026-12-03T23:26:10Z",
+      "updated_at": "2026-12-04T12:40:00Z",
       "matched_keywords": [
         "llm"
       ],
@@ -2011,99 +1577,470 @@
       "reason": "已有较高社区关注度；关键词覆盖 llm；可归入 Inference, LLM 方向。"
     },
     {
-      "full_name": "xorbitsai/inference",
-      "html_url": "https://github.com/xorbitsai/inference",
-      "description": "Open-source inference platform for language, vision, embedding, reranking, image, audio, video, decision, and 3D models. Deploy with multiple engines across heterogeneous hardware, from a laptop to a distributed cluster. Serve models through OpenAI-compatible APIs.",
-      "stargazers_count": 9700,
-      "forks_count": 913,
-      "watchers_count": 9700,
-      "open_issues_count": 41,
+      "full_name": "unclecode/crawl4ai",
+      "html_url": "https://github.com/unclecode/crawl4ai",
+      "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
+      "stargazers_count": 88476,
+      "forks_count": 9246,
+      "watchers_count": 88476,
+      "open_issues_count": 387,
       "language": "Python",
       "license_name": "Apache-2.0",
       "topics": [
-        "artificial-intelligence",
-        "diffusers",
-        "gemma",
-        "glm",
-        "glm-5-3",
-        "inference",
-        "kimi",
-        "kimi-k3",
-        "llama-cpp",
-        "llamacpp",
+        "ai",
+        "ai-agents",
+        "crawl4ai-cloud",
+        "crawler",
+        "data-extraction",
         "llm",
-        "machine-learning",
-        "mlx",
-        "openai-api",
-        "pytorch",
-        "qwen",
-        "sglang",
-        "transformers",
-        "vllm",
-        "whisper"
+        "markdown",
+        "mcp",
+        "open-source",
+        "playwright",
+        "python",
+        "rag",
+        "scraper",
+        "web-crawler",
+        "web-crawling",
+        "web-scraping"
       ],
-      "pushed_at": "2026-12-03T17:36:41Z",
-      "created_at": "2023-06-14T07:05:04Z",
-      "updated_at": "2026-12-03T21:14:21Z",
+      "pushed_at": "2026-11-30T11:27:36Z",
+      "created_at": "2024-05-09T09:48:50Z",
+      "updated_at": "2026-12-04T10:16:38Z",
       "matched_keywords": [
-        "whisper"
+        "llm"
       ],
       "categories": [
-        "Audio",
-        "Embedding",
-        "Inference",
+        "Agent",
+        "Data Engineering",
         "LLM",
-        "Speech",
-        "Video",
-        "Vision"
+        "RAG"
       ],
-      "trend_score": 72.63,
-      "reason": "社区关注度正在形成规模；命中 artificial-intelligence, inference, llm, machine-learning 等 AI 相关 topic；关键词覆盖 whisper；可归入 Audio, Embedding, Inference, LLM 方向。"
+      "trend_score": 72.62,
+      "reason": "已有较高社区关注度；命中 ai, llm, rag 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, Data Engineering, LLM, RAG 方向。"
     },
     {
-      "full_name": "Anil-matcha/Open-Generative-AI",
-      "html_url": "https://github.com/Anil-matcha/Open-Generative-AI",
-      "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
-      "stargazers_count": 37567,
-      "forks_count": 7203,
-      "watchers_count": 37567,
-      "open_issues_count": 32,
-      "language": "JavaScript",
+      "full_name": "thesysdev/openui",
+      "html_url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "stargazers_count": 16747,
+      "forks_count": 1150,
+      "watchers_count": 16747,
+      "open_issues_count": 225,
+      "language": "TypeScript",
       "license_name": "MIT",
       "topics": [
-        "ai-image-generation",
-        "ai-video-generation",
-        "fal-ai-alternative",
-        "generative-ai",
-        "image-to-video",
-        "invideo-alternative",
-        "kling-ai",
-        "lipsync",
-        "midjourney-alternative",
-        "open-source",
-        "openrouter-alternative",
-        "seedance-api",
-        "seedance2",
-        "sora-alternative",
-        "spicyapi",
-        "text-to-image",
-        "text-to-video",
-        "uncensored",
-        "uncensored-ai-image-video-generator",
-        "wan-video"
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
       ],
-      "pushed_at": "2026-12-03T02:38:10Z",
-      "created_at": "2023-05-09T14:12:37Z",
-      "updated_at": "2026-12-03T23:28:37Z",
+      "pushed_at": "2026-12-04T12:41:09Z",
+      "created_at": "2024-12-02T10:40:06Z",
+      "updated_at": "2026-12-04T12:42:39Z",
       "matched_keywords": [
-        "video generation"
+        "llm"
       ],
       "categories": [
-        "Diffusion",
+        "Agent",
+        "LLM"
+      ],
+      "trend_score": 72.54,
+      "reason": "已有较高社区关注度；命中 agents, ai, llm 等 AI 相关 topic；关键词覆盖 llm；可归入 Agent, LLM 方向。"
+    },
+    {
+      "full_name": "earendil-works/pi",
+      "html_url": "https://github.com/earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "stargazers_count": 125580,
+      "forks_count": 16265,
+      "watchers_count": 125580,
+      "open_issues_count": 328,
+      "language": "TypeScript",
+      "license_name": "MIT",
+      "topics": [],
+      "pushed_at": "2026-12-04T12:17:02Z",
+      "created_at": "2025-08-09T14:03:50Z",
+      "updated_at": "2026-12-04T12:25:41Z",
+      "matched_keywords": [
+        "llm"
+      ],
+      "categories": [
+        "AI Coding",
+        "Agent",
+        "LLM"
+      ],
+      "trend_score": 72.49,
+      "reason": "已有较高社区关注度；关键词覆盖 llm；可归入 AI Coding, Agent, LLM 方向。"
+    },
+    {
+      "full_name": "neuml/txtai",
+      "html_url": "https://github.com/neuml/txtai",
+      "description": "💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows",
+      "stargazers_count": 13770,
+      "forks_count": 1103,
+      "watchers_count": 13770,
+      "open_issues_count": 19,
+      "language": "Python",
+      "license_name": "Apache-2.0",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "embeddings",
+        "information-retrieval",
+        "language-model",
+        "large-language-models",
+        "llm",
+        "nlp",
+        "python",
+        "rag",
+        "retrieval-augmented-generation",
+        "search",
+        "search-engine",
+        "semantic-search",
+        "sentence-embeddings",
+        "transformers",
+        "txtai",
+        "vector-database",
+        "vector-search"
+      ],
+      "pushed_at": "2026-12-03T21:28:50Z",
+      "created_at": "2020-08-09T19:14:59Z",
+      "updated_at": "2026-12-04T11:26:25Z",
+      "matched_keywords": [
+        "language model"
+      ],
+      "categories": [
+        "Agent",
+        "Embedding",
+        "Evaluation",
+        "LLM",
+        "RAG",
+        "Workflow"
+      ],
+      "trend_score": 72.39,
+      "reason": "已有较高社区关注度；命中 agents, ai, llm, nlp 等 AI 相关 topic；关键词覆盖 language model；可归入 Agent, Embedding, Evaluation, LLM 方向。"
+    },
+    {
+      "full_name": "NVIDIA-NeMo/Speech",
+      "html_url": "https://github.com/NVIDIA-NeMo/Speech",
+      "description": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and Text-to-Speech)",
+      "stargazers_count": 18813,
+      "forks_count": 3707,
+      "watchers_count": 18813,
+      "open_issues_count": 439,
+      "language": "Python",
+      "license_name": "Apache-2.0",
+      "topics": [
+        "asr",
+        "deeplearning",
+        "generative-ai",
+        "machine-translation",
+        "neural-networks",
+        "speaker-diariazation",
+        "speaker-recognition",
+        "speech-synthesis",
+        "speech-translation",
+        "tts"
+      ],
+      "pushed_at": "2026-12-04T11:31:44Z",
+      "created_at": "2019-08-05T20:16:42Z",
+      "updated_at": "2026-12-03T18:20:32Z",
+      "matched_keywords": [
+        "language model",
+        "large language model"
+      ],
+      "categories": [
+        "LLM",
+        "Multimodal",
+        "Speech"
+      ],
+      "trend_score": 72.27,
+      "reason": "已有较高社区关注度；命中 generative-ai 等 AI 相关 topic；关键词覆盖 language model, large language model；可归入 LLM, Multimodal, Speech 方向。"
+    },
+    {
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stargazers_count": 37995,
+      "forks_count": 1798,
+      "watchers_count": 37995,
+      "open_issues_count": 1291,
+      "language": "Dart",
+      "license_name": "AGPL-3.0",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "pushed_at": "2026-12-04T12:42:38Z",
+      "created_at": "2026-10-25T08:09:52Z",
+      "updated_at": "2026-12-04T12:41:34Z",
+      "matched_keywords": [
+        "llm"
+      ],
+      "categories": [
+        "AI Coding",
+        "Agent",
+        "LLM"
+      ],
+      "trend_score": 72.11,
+      "reason": "已有较高社区关注度；命中 llm 等 AI 相关 topic；关键词覆盖 llm；可归入 AI Coding, Agent, LLM 方向。"
+    },
+    {
+      "full_name": "tt-a1i/archify",
+      "html_url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "stargazers_count": 103215,
+      "forks_count": 7048,
+      "watchers_count": 103215,
+      "open_issues_count": 379,
+      "language": "JavaScript",
+      "license_name": "Apache-2.0",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "architecture-diagram",
+        "claude-code",
+        "claude-skills",
+        "code-analysis",
+        "codex",
+        "coding-agents",
+        "deepseek-harness",
+        "developer-tools",
+        "diagrams",
+        "diagrams-as-code",
+        "dsh-plugin",
+        "flowchart",
+        "llm",
+        "mermaid",
+        "opencode",
+        "software-architecture",
+        "system-design",
+        "visualization"
+      ],
+      "pushed_at": "2026-12-01T15:08:30Z",
+      "created_at": "2026-04-15T05:27:37Z",
+      "updated_at": "2026-12-04T12:39:58Z",
+      "matched_keywords": [
+        "llm"
+      ],
+      "categories": [
+        "AI Coding",
+        "Agent",
+        "LLM",
         "Video"
       ],
-      "trend_score": 72.58,
-      "reason": "已有较高社区关注度；命中 generative-ai 等 AI 相关 topic；关键词覆盖 video generation；可归入 Diffusion, Video 方向。"
+      "trend_score": 72.05,
+      "reason": "已有较高社区关注度；命中 llm 等 AI 相关 topic；关键词覆盖 llm；可归入 AI Coding, Agent, LLM, Video 方向。"
+    },
+    {
+      "full_name": "xtekky/gpt4free",
+      "html_url": "https://github.com/xtekky/gpt4free",
+      "description": "The official gpt4free repository | various collection of powerful language models | opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3",
+      "stargazers_count": 67147,
+      "forks_count": 13418,
+      "watchers_count": 67147,
+      "open_issues_count": 7,
+      "language": "Python",
+      "license_name": "GPL-3.0",
+      "topics": [
+        "chatbot",
+        "chatbots",
+        "chatgpt",
+        "chatgpt-4",
+        "chatgpt-api",
+        "chatgpt-free",
+        "chatgpt4",
+        "deepseek",
+        "deepseek-api",
+        "deepseek-r1",
+        "gpt",
+        "gpt-4",
+        "gpt-4o",
+        "gpt4",
+        "gpt4-api",
+        "language-model",
+        "openai",
+        "openai-api",
+        "openai-chatgpt",
+        "reverse-engineering"
+      ],
+      "pushed_at": "2026-12-04T12:13:09Z",
+      "created_at": "2023-03-29T17:00:43Z",
+      "updated_at": "2026-12-04T08:26:34Z",
+      "matched_keywords": [
+        "language model"
+      ],
+      "categories": [
+        "LLM"
+      ],
+      "trend_score": 70.98,
+      "reason": "已有较高社区关注度；关键词覆盖 language model；可归入 LLM 方向。"
+    },
+    {
+      "full_name": "FurkanGozukara/Stable-Diffusion",
+      "html_url": "https://github.com/FurkanGozukara/Stable-Diffusion",
+      "description": "FLUX, Stable Diffusion, SDXL, SD3, LoRA, Fine Tuning, DreamBooth, Training, Automatic1111, Forge WebUI, SwarmUI, DeepFake, TTS, Animation, Text To Video, Tutorials, Guides, Lectures, Courses, ComfyUI, Google Colab, RunPod, Kaggle, NoteBooks, ControlNet, TTS, Voice Cloning, AI, AI News, ML, ML News, News, Tech, Tech News, Kohya, Midjourney, RunPod",
+      "stargazers_count": 2790,
+      "forks_count": 375,
+      "watchers_count": 2790,
+      "open_issues_count": 19,
+      "language": "Jupyter Notebook",
+      "license_name": "GPL-3.0",
+      "topics": [
+        "ai-art",
+        "coding",
+        "deepfake-generation",
+        "dreambooth",
+        "education",
+        "flux-dev",
+        "flux-lora",
+        "generative-ai",
+        "guides",
+        "how-to",
+        "image-to-video-generation",
+        "kohya-webui",
+        "learning",
+        "lora-training",
+        "programming",
+        "stable-diffusion",
+        "text-to-image",
+        "text-to-video",
+        "tts",
+        "tutorials"
+      ],
+      "pushed_at": "2026-12-03T20:01:08Z",
+      "created_at": "2023-05-01T18:36:11Z",
+      "updated_at": "2026-12-04T10:35:35Z",
+      "matched_keywords": [
+        "controlnet",
+        "dreambooth",
+        "text to video"
+      ],
+      "categories": [
+        "AI Coding",
+        "Audio",
+        "Diffusion",
+        "Fine-tuning",
+        "Speech",
+        "Video"
+      ],
+      "trend_score": 70.2,
+      "reason": "社区关注度正在形成规模；命中 generative-ai 等 AI 相关 topic；关键词覆盖 controlnet, dreambooth, text to video；可归入 AI Coding, Audio, Diffusion, Fine-tuning 方向。"
+    },
+    {
+      "full_name": "ai-boost/awesome-prompts",
+      "html_url": "https://github.com/ai-boost/awesome-prompts",
+      "description": "Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context engineering, agent harnesses, red teaming.",
+      "stargazers_count": 9382,
+      "forks_count": 913,
+      "watchers_count": 9382,
+      "open_issues_count": 0,
+      "language": "Python",
+      "license_name": "GPL-3.0",
+      "topics": [
+        "agents",
+        "awesome",
+        "awesome-list",
+        "chatgpt",
+        "context-engineering",
+        "llm",
+        "papers",
+        "prompt",
+        "prompt-engineering"
+      ],
+      "pushed_at": "2026-12-04T08:33:11Z",
+      "created_at": "2024-01-19T15:15:10Z",
+      "updated_at": "2026-12-04T12:24:17Z",
+      "matched_keywords": [
+        "context engineering",
+        "prompt engineering"
+      ],
+      "categories": [
+        "Agent",
+        "Evaluation",
+        "LLM",
+        "Long Context",
+        "Prompt Engineering"
+      ],
+      "trend_score": 69.83,
+      "reason": "社区关注度正在形成规模；命中 agents, llm 等 AI 相关 topic；关键词覆盖 context engineering, prompt engineering；可归入 Agent, Evaluation, LLM, Long Context 方向。"
+    },
+    {
+      "full_name": "bitsandbytes-foundation/bitsandbytes",
+      "html_url": "https://github.com/bitsandbytes-foundation/bitsandbytes",
+      "description": "Accessible large language models via k-bit quantization for PyTorch.",
+      "stargazers_count": 8565,
+      "forks_count": 963,
+      "watchers_count": 8565,
+      "open_issues_count": 126,
+      "language": "Python",
+      "license_name": "MIT",
+      "topics": [
+        "llm",
+        "machine-learning",
+        "pytorch",
+        "qlora",
+        "quantization"
+      ],
+      "pushed_at": "2026-12-03T22:18:42Z",
+      "created_at": "2021-06-04T00:10:34Z",
+      "updated_at": "2026-12-04T10:54:11Z",
+      "matched_keywords": [
+        "language model",
+        "large language model"
+      ],
+      "categories": [
+        "Fine-tuning",
+        "LLM",
+        "Quantization"
+      ],
+      "trend_score": 69.64,
+      "reason": "社区关注度正在形成规模；命中 llm, machine-learning 等 AI 相关 topic；关键词覆盖 language model, large language model；可归入 Fine-tuning, LLM, Quantization 方向。"
+    },
+    {
+      "full_name": "simonw/llm",
+      "html_url": "https://github.com/simonw/llm",
+      "description": "Access large language models from the command-line",
+      "stargazers_count": 12919,
+      "forks_count": 1143,
+      "watchers_count": 12919,
+      "open_issues_count": 845,
+      "language": "Python",
+      "license_name": "Apache-2.0",
+      "topics": [
+        "ai",
+        "llms",
+        "openai"
+      ],
+      "pushed_at": "2026-12-04T06:42:31Z",
+      "created_at": "2023-04-01T21:16:57Z",
+      "updated_at": "2026-12-04T11:57:22Z",
+      "matched_keywords": [
+        "language model",
+        "large language model"
+      ],
+      "categories": [
+        "LLM"
+      ],
+      "trend_score": 69.35,
+      "reason": "已有较高社区关注度；命中 ai 等 AI 相关 topic；关键词覆盖 language model, large language model；可归入 LLM 方向。"
     }
   ]
 }
